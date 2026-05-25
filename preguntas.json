@@ -1,0 +1,812 @@
+[
+  {
+    "pregunta": "¿Cómo afecta la economía circular a la creación de empleos?",
+    "respuesta": "Fomenta nuevos empleos en áreas de reciclaje y producción sostenible",
+    "opciones": [
+      "Aumenta el desempleo debido a la menor producción",
+      "Disminuye los empleos en sectores tradicionales",
+      "Fomenta nuevos empleos en áreas de reciclaje y producción sostenible"
+    ]
+  },
+  {
+    "pregunta": "¿Qué implica el concepto de “residuos como recurso” en la economía circular?",
+    "respuesta": "Reutilizar y reciclar residuos para crear nuevos productos",
+    "opciones": [
+      "Enviar los residuos a otros países para su tratamiento",
+      "Acumular residuos para una disposición final más eficiente",
+      "Reutilizar y reciclar residuos para crear nuevos productos"
+    ]
+  },
+  {
+    "pregunta": "¿Qué principio promueve la economía circular para los productos?",
+    "respuesta": "Durabilidad y reciclabilidad",
+    "opciones": [
+      "Consumo rápido y continuo",
+      "Durabilidad y reciclabilidad",
+      "Obsolescencia programada"
+    ]
+  },
+  {
+    "pregunta": "¿Qué implica el análisis del ciclo de vida de un producto (ACV)?",
+    "respuesta": "Evaluar el impacto ambiental en todas las etapas del ciclo de vida del producto",
+    "opciones": [
+      "Aumentar la duración del producto sin considerar el impacto ambiental",
+      "Evaluar el impacto ambiental en todas las etapas del ciclo de vida del producto",
+      "Calcular el coste financiero de producción"
+    ]
+  },
+  {
+    "pregunta": "¿Qué es el consumo responsable?",
+    "respuesta": "Optar por productos duraderos y respetuosos con el medio ambiente",
+    "opciones": [
+      "Optar por productos duraderos y respetuosos con el medio ambiente",
+      "Comprar más productos de moda para aumentar el consumo",
+      "Comprar productos de un solo uso para fomentar la economía"
+    ]
+  },
+  {
+    "pregunta": "¿Qué se entiende por ecodiseño?",
+    "respuesta": "Diseñar productos para reducir su impacto ambiental a lo largo de su ciclo de vida",
+    "opciones": [
+      "Aumentar la complejidad del diseño para generar exclusividad",
+      "Diseñar productos exclusivamente estéticos",
+      "Diseñar productos para reducir su impacto ambiental a lo largo de su ciclo de vida"
+    ]
+  },
+  {
+    "pregunta": "¿Qué concepto está relacionado con el cierre de ciclos en la economía circular?",
+    "respuesta": "Reutilizar y reciclar materiales",
+    "opciones": [
+      "Producir y desechar",
+      "Reutilizar y reciclar materiales",
+      "Incrementar el uso de materias primas vírgenes"
+    ]
+  },
+  {
+    "pregunta": "¿Qué implica el concepto de “diseño para el reciclaje”?",
+    "respuesta": "Crear productos que puedan desmontarse fácilmente para su reciclaje",
+    "opciones": [
+      "Crear productos que puedan desmontarse fácilmente para su reciclaje",
+      "Diseñar productos que no pueden ser desechados",
+      "Producir productos con un ciclo de vida corto para fomentar el consumo"
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es un desafío clave en la implementación del análisis de ciclo de vida en las empresas?",
+    "respuesta": "Los altos costes iniciales para evaluar cada etapa del ciclo de vida",
+    "opciones": [
+      "Los altos costes iniciales para evaluar cada etapa del ciclo de vida",
+      "La falta de tecnología disponible",
+      "La falta de interés del consumidor por productos sostenibles"
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es el mayor obstáculo para aplicar plenamente los principios de la economía circular en el modelo de producción actual?",
+    "respuesta": "La falta de infraestructura para el reciclaje y la reutilización a gran escala",
+    "opciones": [
+      "El exceso de recursos naturales disponibles",
+      "La resistencia al cambio por parte de los consumidores",
+      "La falta de infraestructura para el reciclaje y la reutilización a gran escala"
+    ]
+  },
+  {
+    "pregunta": "¿Qué rol juega la innovación tecnológica en la economía circular?",
+    "respuesta": "Permite desarrollar procesos y materiales más sostenibles",
+    "opciones": [
+      "Retrasa la transición hacia modelos sostenibles debido a los altos costes",
+      "Facilita la creación de nuevos productos desechables",
+      "Permite desarrollar procesos y materiales más sostenibles"
+    ]
+  },
+  {
+    "pregunta": "¿Qué impacto tiene la escasez de materias primas en la economía actual?",
+    "respuesta": "Promueve la búsqueda de materiales reciclados y sostenibles",
+    "opciones": [
+      "Obliga a las empresas a acelerar la producción",
+      "Promueve la búsqueda de materiales reciclados y sostenibles",
+      "Aumenta la explotación de recursos naturales"
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es el objetivo principal de la economía circular?",
+    "respuesta": "Mantener los productos, materiales y recursos en uso",
+    "opciones": [
+      "Mantener los productos, materiales y recursos en uso",
+      "Incrementar la extracción de recursos naturales",
+      "Aumentar el consumo de productos desechables"
+    ]
+  },
+  {
+    "pregunta": "¿Qué tipo de actividades personales aumentan las emisiones de carbono?",
+    "respuesta": "Uso excesivo de vehículos privados.",
+    "opciones": [
+      "Uso de transporte público.",
+      "Instalación de paneles solares en casa.",
+      "Uso excesivo de vehículos privados."
+    ]
+  },
+  {
+    "pregunta": "¿Cómo puede un ciudadano contribuir a la reducción de residuos en su vida diaria?",
+    "respuesta": "Utilizando productos reciclables y reutilizables.",
+    "opciones": [
+      "Tirando todos los residuos en un solo contenedor.",
+      "Utilizando productos reciclables y reutilizables.",
+      "Comprando productos empaquetados en plástico."
+    ]
+  },
+  {
+    "pregunta": "¿Cómo se puede minimizar el impacto ambiental en el sector de la construcción?",
+    "respuesta": "Usar materiales reciclables y reducir los residuos.",
+    "opciones": [
+      "Usar materiales reciclables y reducir los residuos.",
+      "Reducir los costes sin importar el impacto.",
+      "Ampliar el uso de combustibles fósiles."
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es una estrategia común para hacer las actividades más sostenibles?",
+    "respuesta": "Reciclar y reducir la producción de residuos.",
+    "opciones": [
+      "Reciclar y reducir la producción de residuos.",
+      "Incrementar el uso de plásticos desechables.",
+      "Usar combustibles fósiles para todas las actividades."
+    ]
+  },
+  {
+    "pregunta": "¿Cómo contribuye la producción industrial de plásticos a la contaminación oceánica?",
+    "respuesta": "A través del vertido de microplásticos en los océanos.",
+    "opciones": [
+      "A través del vertido de microplásticos en los océanos.",
+      "Mediante el aumento de la biodiversidad marina.",
+      "Creando barreras naturales en los océanos."
+    ]
+  },
+  {
+    "pregunta": "¿Qué actividad doméstica puede ayudar a reducir el impacto ambiental en el hogar?",
+    "respuesta": "Usar electrodomésticos de bajo consumo energético.",
+    "opciones": [
+      "Desperdiciar agua al lavar los platos.",
+      "Dejar las luces encendidas todo el día.",
+      "Usar electrodomésticos de bajo consumo energético."
+    ]
+  },
+  {
+    "pregunta": "¿Qué estrategia de gestión sostenible puede reducir el impacto ambiental de una empresa?",
+    "respuesta": "Uso de sistemas de energía limpia y reciclaje de residuos.",
+    "opciones": [
+      "Uso de sistemas de energía limpia y reciclaje de residuos.",
+      "Emplear más recursos naturales.",
+      "Aumento de la producción sin gestión de residuos."
+    ]
+  },
+  {
+    "pregunta": "¿Qué es el impacto ambiental directo de una actividad profesional?",
+    "respuesta": "La cantidad de recursos consumidos y residuos generados.",
+    "opciones": [
+      "El uso eficiente de energía.",
+      "La cantidad de recursos consumidos y residuos generados.",
+      "La reducción de emisiones."
+    ]
+  },
+  {
+    "pregunta": "¿Qué normativa se debe cumplir antes de la construcción de una planta industrial?",
+    "respuesta": "Evaluación de Impacto Ambiental (EIA).",
+    "opciones": [
+      "Evaluación de Impacto Ambiental (EIA).",
+      "Legislación de transporte.",
+      "Normativa laboral."
+    ]
+  },
+  {
+    "pregunta": "¿Qué desafío enfrentan las empresas al implementar tecnologías sostenibles en sus actividades productivas?",
+    "respuesta": "Costos iniciales altos y necesidad de cambiar procesos establecidos.",
+    "opciones": [
+      "Costos iniciales altos y necesidad de cambiar procesos establecidos.",
+      "Aumento inmediato de beneficios económicos.",
+      "Falta de normativas ambientales."
+    ]
+  },
+  {
+    "pregunta": "¿Qué impacto tiene la sobreexplotación de acuíferos en el medio ambiente?",
+    "respuesta": "Agotamiento de fuentes de agua y desertificación.",
+    "opciones": [
+      "Agotamiento de fuentes de agua y desertificación.",
+      "Aumento de la biodiversidad acuática.",
+      "Mejor uso de los recursos hídricos."
+    ]
+  },
+  {
+    "pregunta": "¿Cómo afecta la pesca no sostenible al medio ambiente?",
+    "respuesta": "Agota las poblaciones de peces y daña los ecosistemas acuáticos.",
+    "opciones": [
+      "Aumenta la biodiversidad marina.",
+      "Reduce la contaminación del agua.",
+      "Agota las poblaciones de peces y daña los ecosistemas acuáticos."
+    ]
+  },
+  {
+    "pregunta": "¿Qué medida personal puede ayudar a reducir el impacto ambiental?",
+    "respuesta": "Usar bombillas LED en lugar de incandescentes.",
+    "opciones": [
+      "Dejar los electrodomésticos conectados cuando no se usan.",
+      "Usar bombillas LED en lugar de incandescentes.",
+      "Utilizar plásticos de un solo uso."
+    ]
+  },
+  {
+    "pregunta": "¿Qué factor se debe tener en cuenta al diseñar un plan de sostenibilidad?",
+    "respuesta": "Las expectativas de los grupos de interés y los riesgos ASG.",
+    "opciones": [
+      "El tamaño de la empresa.",
+      "Las expectativas de los grupos de interés y los riesgos ASG.",
+      "Solo los costes operativos."
+    ]
+  },
+  {
+    "pregunta": "¿Qué aspecto se debe incluir en las estrategias de sostenibilidad empresarial?",
+    "respuesta": "La reducción de la huella ambiental.",
+    "opciones": [
+      "El aumento de beneficios financieros inmediatos.",
+      "La reducción de la huella ambiental.",
+      "La eliminación de la competencia."
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es un beneficio de la transparencia en la elaboración del informe de sostenibilidad?",
+    "respuesta": "Mejorar la percepción pública de la empresa.",
+    "opciones": [
+      "Facilitar la auditoría interna.",
+      "Mejorar la percepción pública de la empresa.",
+      "Aumentar los costes operativos."
+    ]
+  },
+  {
+    "pregunta": "¿Qué debe hacer una empresa para alinear sus objetivos de sostenibilidad con las expectativas de sus grupos de interés?",
+    "respuesta": "Consultar regularmente con los grupos de interés y ajustar sus estrategias.",
+    "opciones": [
+      "Ignorar las expectativas del público.",
+      "Reducir los informes de sostenibilidad para evitar escrutinio.",
+      "Consultar regularmente con los grupos de interés y ajustar sus estrategias."
+    ]
+  },
+  {
+    "pregunta": "¿Qué medida puede mejorar la sostenibilidad en una empresa a nivel social?",
+    "respuesta": "Promoción de la igualdad de oportunidades entre los empleados.",
+    "opciones": [
+      "Implementación de horarios laborales más extensos.",
+      "Aumento del consumo energético.",
+      "Promoción de la igualdad de oportunidades entre los empleados."
+    ]
+  },
+  {
+    "pregunta": "¿Qué beneficio económico puede resultar de una estrategia de sostenibilidad bien implementada?",
+    "respuesta": "Mayor resistencia frente a sanciones regulatorias.",
+    "opciones": [
+      "Mayor resistencia frente a sanciones regulatorias.",
+      "Aumento de la obsolescencia de productos.",
+      "Reducción de oportunidades en nuevos mercados."
+    ]
+  },
+  {
+    "pregunta": "¿Qué se debe considerar al seleccionar indicadores para un informe de sostenibilidad?",
+    "respuesta": "Deben ser relevantes para las áreas ASG e incluir tanto resultados cualitativos como cuantitativos.",
+    "opciones": [
+      "Deben reflejar solo los beneficios financieros.",
+      "Deben centrarse en las metas a corto plazo de la empresa.",
+      "Deben ser relevantes para las áreas ASG e incluir tanto resultados cualitativos como cuantitativos."
+    ]
+  },
+  {
+    "pregunta": "¿Qué aspecto clave debe incluirse en la elaboración de un informe de sostenibilidad?",
+    "respuesta": "Los resultados de las acciones ASG.",
+    "opciones": [
+      "Información sobre la reducción de los beneficios de la empresa.",
+      "Los resultados de las acciones ASG.",
+      "Solo las mejoras en la producción."
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es uno de los principales retos al establecer un plan de sostenibilidad empresarial?",
+    "respuesta": "La integración de todas las áreas de la empresa en las estrategias de sostenibilidad.",
+    "opciones": [
+      "La integración de todas las áreas de la empresa en las estrategias de sostenibilidad.",
+      "La creación de nuevos productos.",
+      "El aumento de la competitividad en el mercado."
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es el papel de un plan de formación en estrategias de sostenibilidad?",
+    "respuesta": "Educar a los empleados sobre prácticas sostenibles.",
+    "opciones": [
+      "Educar a los empleados sobre prácticas sostenibles.",
+      "Reducir el presupuesto de sostenibilidad.",
+      "Aumentar la producción sin importar el impacto ambiental."
+    ]
+  },
+  {
+    "pregunta": "¿Qué riesgo puede enfrentar una empresa al no involucrar a los grupos de interés en la creación de un plan de sostenibilidad?",
+    "respuesta": "Falta de legitimidad y apoyo en la implementación del plan.",
+    "opciones": [
+      "Pérdida de control sobre la dirección de la empresa.",
+      "Falta de legitimidad y apoyo en la implementación del plan.",
+      "Aumento de las expectativas del público en general."
+    ]
+  },
+  {
+    "pregunta": "¿Qué es necesario para la correcta implementación de un plan de formación en sostenibilidad?",
+    "respuesta": "Formar a todos los niveles de la organización.",
+    "opciones": [
+      "Contratar expertos externos para todas las decisiones.",
+      "Solo entrenar a los directivos.",
+      "Formar a todos los niveles de la organización."
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es el principal desafío al establecer un plan de formación en estrategias de sostenibilidad?",
+    "respuesta": "Mantener la coherencia entre las metas ambientales, sociales y económicas de la empresa.",
+    "opciones": [
+      "Establecer una jerarquía clara dentro del plan de formación.",
+      "Asegurar que los empleados reciban incentivos financieros por participar.",
+      "Mantener la coherencia entre las metas ambientales, sociales y económicas de la empresa."
+    ]
+  },
+  {
+    "pregunta": "¿Qué aspecto debe medirse al evaluar el desempeño de sostenibilidad de una empresa?",
+    "respuesta": "La reducción de emisiones y el uso de energías renovables.",
+    "opciones": [
+      "El crecimiento de la empresa en los mercados internacionales.",
+      "La reducción de emisiones y el uso de energías renovables.",
+      "La rotación del personal."
+    ]
+  },
+  {
+    "pregunta": "¿Qué ventaja tiene la utilización de energías verdes en la economía circular?",
+    "respuesta": "Reduce las emisiones contaminantes y promueve la sostenibilidad",
+    "opciones": [
+      "Reduce las emisiones contaminantes y promueve la sostenibilidad",
+      "Aumenta la dependencia de combustibles fósiles",
+      "Incrementa los costes de producción"
+    ]
+  },
+  {
+    "pregunta": "¿Qué implica el consumo responsable?",
+    "respuesta": "Priorizar productos que minimicen el impacto ambiental",
+    "opciones": [
+      "Priorizar productos que minimicen el impacto ambiental",
+      "Optar por productos de un solo uso",
+      "Comprar más para apoyar la economía"
+    ]
+  },
+  {
+    "pregunta": "¿Qué caracteriza al modelo actual de producción y consumo que la economía circular quiere transformar?",
+    "respuesta": "El modelo lineal de \"usar y tirar\"",
+    "opciones": [
+      "El enfoque en la reutilización de productos",
+      "El modelo lineal de \"usar y tirar\"",
+      "La economía colaborativa"
+    ]
+  },
+  {
+    "pregunta": "¿Qué ventaja ofrece la economía circular frente al modelo tradicional?",
+    "respuesta": "Reducción de residuos y emisiones contaminantes",
+    "opciones": [
+      "Mayor cantidad de productos en menor tiempo",
+      "Mayor dependencia de materias primas vírgenes",
+      "Reducción de residuos y emisiones contaminantes"
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es un reto principal para la adopción de la economía circular en las empresas?",
+    "respuesta": "El alto coste inicial de implementar tecnologías sostenibles",
+    "opciones": [
+      "La falta de mano de obra calificada",
+      "La resistencia del consumidor a adoptar productos reciclados",
+      "El alto coste inicial de implementar tecnologías sostenibles"
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es uno de los mayores desafíos al diseñar productos con ecodiseño?",
+    "respuesta": "Equilibrar las necesidades funcionales y reducir el impacto ambiental",
+    "opciones": [
+      "Aumentar el tiempo de producción para hacerlos más duraderos",
+      "Equilibrar las necesidades funcionales y reducir el impacto ambiental",
+      "Asegurar que los productos mantengan una estética atractiva"
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es una estrategia clave para aplicar los principios de la economía circular?",
+    "respuesta": "Reutilizar y reciclar productos y materiales",
+    "opciones": [
+      "Reutilizar y reciclar productos y materiales",
+      "Aumentar el uso de materias primas vírgenes",
+      "Incrementar la producción sin consideración por los residuos"
+    ]
+  },
+  {
+    "pregunta": "¿Qué principio guía la economía circular en cuanto a la producción de residuos?",
+    "respuesta": "Minimizar los residuos y fomentar su reutilización",
+    "opciones": [
+      "Maximizar los residuos para su reciclaje",
+      "Almacenar los residuos para su disposición final",
+      "Minimizar los residuos y fomentar su reutilización"
+    ]
+  },
+  {
+    "pregunta": "¿Qué es el ciclo de vida de un producto?",
+    "respuesta": "Las etapas desde la extracción de materias primas hasta su disposición final",
+    "opciones": [
+      "El período durante el cual un producto está en tendencia",
+      "Las etapas desde la extracción de materias primas hasta su disposición final",
+      "El tiempo que tarda un producto en fabricarse"
+    ]
+  },
+  {
+    "pregunta": "¿Qué tipo de energía es fundamental para una producción sostenible?",
+    "respuesta": "Energía renovable",
+    "opciones": [
+      "Energía renovable",
+      "Energía fósil",
+      "Energía nuclear"
+    ]
+  },
+  {
+    "pregunta": "¿Qué es el ecodiseño?",
+    "respuesta": "Un diseño que minimiza el impacto ambiental durante todo el ciclo de vida del producto",
+    "opciones": [
+      "Un diseño que minimiza el impacto ambiental durante todo el ciclo de vida del producto",
+      "Un diseño que prioriza la estética sobre la funcionalidad",
+      "Un diseño que utiliza materiales más costosos para aumentar el valor del producto"
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es el principal objetivo de los procesos de producción sostenible?",
+    "respuesta": "Minimizar el impacto ambiental y maximizar el uso eficiente de los recursos",
+    "opciones": [
+      "Garantizar que los productos tengan un ciclo de vida corto",
+      "Minimizar el impacto ambiental y maximizar el uso eficiente de los recursos",
+      "Aumentar la eficiencia sin importar los costes ambientales"
+    ]
+  },
+  {
+    "pregunta": "¿Cómo afecta el concepto de \"obsolescencia programada\" al modelo de economía circular?",
+    "respuesta": "Dificulta la implementación de la economía circular, ya que los productos están diseñados para no durar",
+    "opciones": [
+      "Promueve la sostenibilidad al alentar el reciclaje temprano",
+      "Ayuda a las empresas a producir más productos sostenibles a largo plazo",
+      "Dificulta la implementación de la economía circular, ya que los productos están diseñados para no durar"
+    ]
+  },
+  {
+    "pregunta": "¿Qué efecto tiene la gestión inadecuada de residuos industriales?",
+    "respuesta": "Contamina el suelo y las fuentes de agua.",
+    "opciones": [
+      "Mejora la calidad del aire.",
+      "Contamina el suelo y las fuentes de agua.",
+      "Incrementa la biodiversidad."
+    ]
+  },
+  {
+    "pregunta": "¿Qué técnica agrícola puede reducir significativamente el impacto ambiental y mejorar la sostenibilidad?",
+    "respuesta": "Agricultura regenerativa y prácticas de permacultura.",
+    "opciones": [
+      "Agricultura de monocultivo intensivo.",
+      "Agricultura regenerativa y prácticas de permacultura.",
+      "Uso masivo de fertilizantes químicos."
+    ]
+  },
+  {
+    "pregunta": "¿Qué medidas pueden tomar las empresas para reducir las emisiones de gases de efecto invernadero?",
+    "respuesta": "Invertir en tecnologías limpias y energías renovables.",
+    "opciones": [
+      "Aumentar la quema de combustibles fósiles.",
+      "Invertir en tecnologías limpias y energías renovables.",
+      "Subir la producción sin restricciones."
+    ]
+  },
+  {
+    "pregunta": "¿Qué sector profesional es responsable de la mayor generación de residuos plásticos?",
+    "respuesta": "Industria de envases y embalaje.",
+    "opciones": [
+      "Educación.",
+      "Industria de envases y embalaje.",
+      "Agricultura."
+    ]
+  },
+  {
+    "pregunta": "¿Qué sector es uno de los principales contribuyentes al cambio climático?",
+    "respuesta": "El transporte basado en combustibles fósiles.",
+    "opciones": [
+      "La energía renovable.",
+      "La agricultura ecológica.",
+      "El transporte basado en combustibles fósiles."
+    ]
+  },
+  {
+    "pregunta": "¿Cómo contribuye el consumo responsable a la sostenibilidad ambiental?",
+    "respuesta": "Reduciendo la demanda de productos que generan impactos negativos.",
+    "opciones": [
+      "Aumentando el uso de productos no reciclables.",
+      "Reduciendo la demanda de productos que generan impactos negativos.",
+      "Promoviendo la compra de productos de un solo uso."
+    ]
+  },
+  {
+    "pregunta": "¿Qué tipo de energía es más utilizada en actividades sostenibles?",
+    "respuesta": "Energía renovable.",
+    "opciones": [
+      "Energía fósil.",
+      "Energía nuclear.",
+      "Energía renovable."
+    ]
+  },
+  {
+    "pregunta": "¿Qué sector profesional tiene el mayor impacto en la deforestación global?",
+    "respuesta": "Agricultura intensiva y ganadería.",
+    "opciones": [
+      "Tecnología.",
+      "Agricultura intensiva y ganadería.",
+      "Sector financiero."
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es una de las formas en las que las actividades profesionales pueden causar deforestación?",
+    "respuesta": "Agricultura intensiva y tala indiscriminada.",
+    "opciones": [
+      "Uso de energías renovables en la producción.",
+      "Agricultura intensiva y tala indiscriminada.",
+      "Protección de los hábitats naturales."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta utilizan las empresas para evaluar los impactos ambientales de sus actividades?",
+    "respuesta": "Evaluación de Impacto Ambiental (EIA).",
+    "opciones": [
+      "Informe financiero.",
+      "Evaluación de Impacto Ambiental (EIA).",
+      "Auditoría de calidad."
+    ]
+  },
+  {
+    "pregunta": "¿Qué tipo de residuos es más común en actividades industriales?",
+    "respuesta": "Residuos peligrosos y químicos.",
+    "opciones": [
+      "Residuos peligrosos y químicos.",
+      "Residuos orgánicos.",
+      "Desechos textiles."
+    ]
+  },
+  {
+    "pregunta": "¿Cómo puede afectar la pérdida de biodiversidad a los ecosistemas y las actividades humanas?",
+    "respuesta": "Disminuye la capacidad de los ecosistemas para proveer servicios esenciales, como agua limpia y polinización.",
+    "opciones": [
+      "No tiene impacto directo sobre las actividades humanas.",
+      "Mejora la resiliencia de los ecosistemas frente a desastres naturales.",
+      "Disminuye la capacidad de los ecosistemas para proveer servicios esenciales, como agua limpia y polinización."
+    ]
+  },
+  {
+    "pregunta": "¿Qué impacto ambiental tiene el uso excesivo de agua en actividades industriales?",
+    "respuesta": "Escasez de recursos hídricos y contaminación del agua.",
+    "opciones": [
+      "Aumento de la biodiversidad.",
+      "Escasez de recursos hídricos y contaminación del agua.",
+      "Mejora de la calidad del suelo."
+    ]
+  },
+  {
+    "pregunta": "¿Qué componente es esencial para reducir el impacto ambiental en una empresa?",
+    "respuesta": "Optimizar el uso de recursos naturales y energías renovables.",
+    "opciones": [
+      "Aumentar la rotación de personal.",
+      "Desarrollar estrategias de reducción de costes inmediatos.",
+      "Optimizar el uso de recursos naturales y energías renovables."
+    ]
+  },
+  {
+    "pregunta": "¿Qué enfoque debe tener una empresa para minimizar los impactos negativos ambientales?",
+    "respuesta": "Adoptar tecnologías limpias y mejorar la eficiencia de recursos.",
+    "opciones": [
+      "Ignorar las normativas ambientales.",
+      "Reducir costes operativos a toda costa.",
+      "Adoptar tecnologías limpias y mejorar la eficiencia de recursos."
+    ]
+  },
+  {
+    "pregunta": "¿Qué estrategia puede utilizar una empresa para abordar los impactos negativos en sus operaciones?",
+    "respuesta": "Invertir en tecnologías limpias y adoptar principios de economía circular.",
+    "opciones": [
+      "Ignorar las normativas ambientales hasta ser sancionada.",
+      "Invertir en tecnologías limpias y adoptar principios de economía circular.",
+      "Reducir la inversión en sostenibilidad para priorizar el crecimiento."
+    ]
+  },
+  {
+    "pregunta": "¿Qué papel juegan los grupos de interés en la identificación de objetivos de sostenibilidad?",
+    "respuesta": "Ayudan a definir expectativas y establecer prioridades.",
+    "opciones": [
+      "Son consultados solo en la fase final del proceso.",
+      "Ayudan a definir expectativas y establecer prioridades.",
+      "Influyen en la creación de políticas sin impacto real."
+    ]
+  },
+  {
+    "pregunta": "¿Qué grupo de interés puede influir en las políticas de sostenibilidad de una empresa?",
+    "respuesta": "Los proveedores.",
+    "opciones": [
+      "Los proveedores.",
+      "Los competidores.",
+      "Los gobiernos de otros países."
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es uno de los mayores desafíos en la implementación de un plan de sostenibilidad a largo plazo?",
+    "respuesta": "Alineación de los objetivos de sostenibilidad con las fluctuaciones del mercado financiero.",
+    "opciones": [
+      "Falta de acceso a nuevas tecnologías.",
+      "Alineación de los objetivos de sostenibilidad con las fluctuaciones del mercado financiero.",
+      "La necesidad de aumentar los precios de los productos."
+    ]
+  },
+  {
+    "pregunta": "¿Cómo pueden los grupos de interés influir en la sostenibilidad de una empresa?",
+    "respuesta": "Proporcionando opiniones sobre las acciones de la empresa.",
+    "opciones": [
+      "Proporcionando opiniones sobre las acciones de la empresa.",
+      "Aumentando los costes operativos.",
+      "No tienen influencia."
+    ]
+  },
+  {
+    "pregunta": "¿Cómo se pueden evaluar los resultados de un plan de sostenibilidad empresarial?",
+    "respuesta": "Analizando los indicadores de desempeño social, ambiental y de gobernanza.",
+    "opciones": [
+      "Analizando los indicadores de desempeño social, ambiental y de gobernanza.",
+      "Reduciendo el personal.",
+      "Aumentando el presupuesto de marketing."
+    ]
+  },
+  {
+    "pregunta": "¿Cuál de los mayores obstáculos para la evaluación precisa del desempeño en sostenibilidad?",
+    "respuesta": "La subjetividad en la definición de metas ASG.",
+    "opciones": [
+      "El exceso de regulaciones ambientales.",
+      "La subjetividad en la definición de metas ASG.",
+      "La falta de datos financieros."
+    ]
+  },
+  {
+    "pregunta": "¿Qué agente es clave en la elaboración del Plan de Sostenibilidad de una empresa?",
+    "respuesta": "Los clientes.",
+    "opciones": [
+      "Los clientes.",
+      "El gobierno local.",
+      "Los accionistas."
+    ]
+  },
+  {
+    "pregunta": "¿Qué impacto positivo puede tener la implementación de estrategias de sostenibilidad en una empresa?",
+    "respuesta": "Mejora la reputación y reduce costes a largo plazo.",
+    "opciones": [
+      "Aumenta la producción sin preocuparse por el medioambiente.",
+      "Mejora la reputación y reduce costes a largo plazo.",
+      "Reduce la necesidad de auditar las operaciones."
+    ]
+  },
+  {
+    "pregunta": "¿Qué tipo de informe es crucial para medir el éxito de las políticas de sostenibilidad?",
+    "respuesta": "Informe de sostenibilidad.",
+    "opciones": [
+      "Informe de productividad.",
+      "Informe de desempeño financiero.",
+      "Informe de sostenibilidad."
+    ]
+  },
+  {
+    "pregunta": "¿Qué desafío principal enfrenta una empresa al intentar cumplir con todas las expectativas ASG?",
+    "respuesta": "Dificultad para equilibrar las expectativas de los diferentes grupos de interés.",
+    "opciones": [
+      "Falta de recursos económicos.",
+      "Dificultad para equilibrar las expectativas de los diferentes grupos de interés.",
+      "Aumento inmediato de beneficios financieros."
+    ]
+  },
+  {
+    "pregunta": "¿Qué elemento es clave en un informe de sostenibilidad?",
+    "respuesta": "Descripción de las acciones medioambientales, sociales y de gobernanza.",
+    "opciones": [
+      "Descripción de las acciones medioambientales, sociales y de gobernanza.",
+      "Estrategia de expansión de mercado.",
+      "Análisis financiero detallado."
+    ]
+  },
+  {
+    "pregunta": "¿Cómo puede la economía circular reducir el uso de materias primas vírgenes?",
+    "respuesta": "Promoviendo el reciclaje y la reutilización de materiales",
+    "opciones": [
+      "Aumentando la producción desechable",
+      "Importando materias primas de otros países",
+      "Promoviendo el reciclaje y la reutilización de materiales"
+    ]
+  },
+  {
+    "pregunta": "¿Cómo puede el ecodiseño fomentar la economía circular?",
+    "respuesta": "Diseñando productos fáciles de reciclar y reutilizar",
+    "opciones": [
+      "Reduciendo los costes de producción",
+      "Aumentando el valor de los productos mediante el uso de materiales más costosos",
+      "Diseñando productos fáciles de reciclar y reutilizar"
+    ]
+  },
+  {
+    "pregunta": "¿Cómo se relaciona el ecodiseño con la economía circular?",
+    "respuesta": "Crear productos duraderos y fáciles de reciclar",
+    "opciones": [
+      "Incrementar la cantidad de productos fabricados",
+      "Crear productos duraderos y fáciles de reciclar",
+      "Diseñar productos que fomenten el consumo desechable"
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es un beneficio clave de la economía verde frente al modelo tradicional?",
+    "respuesta": "Reducción de las emisiones y residuos",
+    "opciones": [
+      "Reducción de las emisiones y residuos",
+      "Aumento de la cantidad de residuos",
+      "Producción sin límites con materias primas vírgenes"
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es el propósito de la normativa ambiental en las actividades económicas?",
+    "respuesta": "Regular y reducir los impactos negativos sobre el medio ambiente.",
+    "opciones": [
+      "Regular y reducir los impactos negativos sobre el medio ambiente.",
+      "Incrementar la explotación de recursos.",
+      "Promover el uso ilimitado de recursos naturales."
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es una de las estrategias principales para reducir el impacto ambiental del transporte?",
+    "respuesta": "Fomentar el uso de vehículos eléctricos y transporte público.",
+    "opciones": [
+      "Aumentar el uso de vehículos de combustión interna.",
+      "Ampliar las carreteras y autopistas.",
+      "Fomentar el uso de vehículos eléctricos y transporte público."
+    ]
+  },
+  {
+    "pregunta": "¿Qué sistema de gestión ambiental puede implementar una empresa para reducir su impacto?",
+    "respuesta": "ISO 14001.",
+    "opciones": [
+      "ISO 14001.",
+      "Certificación de calidad.",
+      "Auditoría financiera."
+    ]
+  },
+  {
+    "pregunta": "¿Qué sector empresarial tiene mayor riesgo de sobreexplotación de recursos naturales?",
+    "respuesta": "Industria extractiva y minera.",
+    "opciones": [
+      "Sector tecnológico.",
+      "Sector turístico.",
+      "Industria extractiva y minera."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta puede utilizar una empresa para medir el éxito de sus políticas de sostenibilidad?",
+    "respuesta": "Indicadores clave de desempeño (KPI) ambientales y sociales.",
+    "opciones": [
+      "Opiniones de los accionistas.",
+      "Indicadores clave de desempeño (KPI) ambientales y sociales.",
+      "Análisis de rentabilidad a corto plazo."
+    ]
+  },
+  {
+    "pregunta": "¿Cuál de los siguientes es un objetivo de las estrategias de sostenibilidad empresarial?",
+    "respuesta": "Minimizar el impacto ambiental y mejorar la eficiencia.",
+    "opciones": [
+      "Incrementar la producción sin importar el impacto.",
+      "Aumentar las ganancias a corto plazo.",
+      "Minimizar el impacto ambiental y mejorar la eficiencia."
+    ]
+  }
+]
